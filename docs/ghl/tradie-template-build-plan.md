@@ -152,10 +152,10 @@ If the setting isn't available, build it as **Workflow 2** below instead (don't 
 > Hi {{contact.first_name}}, I'll close off your quote for now so I'm not bugging you. If you'd still like it done down the track, just reply here and I'll sort it. Cheers, {{custom_values.owner_first_name}}
 
 **T8 – Review request**
-> Hi {{contact.first_name}}, thanks again for choosing {{custom_values.business_name}}! If you're happy with the job, a quick Google review would really help my small business: {{custom_values.review_link}} Cheers, {{custom_values.owner_first_name}}. Reply STOP to opt out.
+> Hi {{contact.first_name}}, thanks again for choosing {{custom_values.business_name}}! If you're happy with the job, would you mind leaving a quick Google review? {{custom_values.review_link}} Cheers, {{custom_values.owner_first_name}}. Reply STOP to opt out.
 
 **T9 – Review reminder**
-> Hi {{contact.first_name}}, just a gentle nudge on that review if you get a sec: {{custom_values.review_link}} No worries if not, appreciate it either way! Reply STOP to opt out.
+> Hi {{contact.first_name}}, just a quick reminder about that Google review if you get a sec: {{custom_values.review_link}} No worries if not, thanks again! Reply STOP to opt out.
 
 **T10 – Owner alert: new lead** (sent to {{custom_values.owner_mobile}}, not the customer)
 > New lead: {{contact.name}}, {{contact.phone}}. Suburb: {{contact.suburb}}. Job: {{contact.job_details}}. Source: {{contact.lead_source}}
@@ -180,7 +180,7 @@ Emails run alongside the texts. **Owner email alerts are permanent.** Customer e
 > Hi {{contact.first_name}}, just checking you received your quote OK. Happy to answer any questions or walk through it on the phone: {{custom_values.business_phone}}. If you'd like to go ahead, just reply to this email and we'll lock in a start date. Cheers, {{custom_values.owner_first_name}}
 
 **E8 – Review request (customer)**. Subject: `Thanks for choosing {{custom_values.business_name}}`
-> Hi {{contact.first_name}}, thanks again for choosing {{custom_values.business_name}}. If you're happy with the job, a quick Google review would really help our small business. It takes 30 seconds: {{custom_values.review_link}} Cheers, {{custom_values.owner_first_name}}
+> Hi {{contact.first_name}}, thanks again for choosing {{custom_values.business_name}}. If you were happy with the job, would you mind leaving a quick Google review? It only takes 30 seconds: {{custom_values.review_link}} Cheers, {{custom_values.owner_first_name}}
 
 **EA – Owner alert: new lead** (to `{{custom_values.business_email}}`). Subject: `New enquiry: {{contact.name}}`
 > New enquiry from {{contact.name}}
@@ -321,6 +321,7 @@ Use your own mobile as a test contact in **Tradie Template**:
 - [ ] Custom values come across **blank** from the snapshot: fill in every one
 - [ ] Check Workflow 3's calendar filter, the chatbot's booking calendar and Workflow 1's form trigger all point to **this account's** calendar and form, not the template's
 - [ ] Fill in every Custom Value (name, owner, **owner mobile**, phone, email, website, review link, area, trade, hours, **booking mode**)
+- [ ] **Short links on the client's website** (Cloudflare `_redirects`): `/review` → their Google review link, `/book` → their Free site visit calendar link. Use `https://<clientdomain>/review` and `/book` in the Review Link and Booking Link custom values and the missed-call text, so links look professional
 - [ ] **Review Link:** open the client's Google Business Profile (the onboarding form gets you added as a manager) → **Ask for reviews** → copy the link → paste into the Review Link custom value. Takes 1 minute. If they have no profile yet, create and verify it first. Review requests can't work without it
 - [ ] **Booking Link:** copy the client's own "Free site visit" calendar link into the Booking Link custom value (each account gets a new link)
 - [ ] Check Business Profile and user time zones are the client's city (e.g. Australia/Sydney, not Brisbane)
