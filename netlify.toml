@@ -35,6 +35,13 @@
   status = 302
   force = true
 
+# Short review link -> Google review page
+[[redirects]]
+  from = "/review"
+  to = "https://g.page/r/CX344LMqpUeLEBM/review"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
