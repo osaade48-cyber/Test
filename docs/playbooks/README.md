@@ -9,6 +9,7 @@ Step-by-step checklists for every new client, built from what we did for Avera E
 | [02 – SEO & Google profile](02-seo.md) | Google Starter or SEO (and the basic Google profile setup included with other services) |
 | [03 – Google Ads](03-google-ads.md) | Google Ads Starter or Standard |
 | [04 – CRM, follow-ups & phone](04-crm-phone.md) | Review requests, CRM and follow-ups, or any bundle with the CRM |
+| [05 – AI receptionist & lead caller](05-ai-voice.md) | AI receptionist, AI lead caller, Reception or Growth bundles |
 
 Reference docs: [GHL template build plan](../ghl/tradie-template-build-plan.md) · [Hosting standard](../hosting.md) · [Google Business Profile rules](../google-business-profile.md)
 
