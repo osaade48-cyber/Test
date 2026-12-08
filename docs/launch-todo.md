@@ -10,3 +10,13 @@ Do these when tradebooked.com.au goes live on Cloudflare Pages.
 - [ ] Onboarding form: add a proof-of-address upload for the client's GHL phone number (regulatory bundle)
 - [ ] GST decision and real ABN in the footer
 - [ ] Search Console + sitemap for tradebooked.com.au
+
+## AI receptionist demo (on the website)
+- [x] Address bundle (Dural) validated in the TradeBooked sub-account
+- [ ] Regulatory bundle (Individual, Mobile): upload passport + licence and submit (Draft until then)
+- [x] Voice AI agent "TradeBooked demo receptionist" built (Bailey, 0.9 speed, backchanneling, 5-min max, saves first name, suburb, trade); not attached to a number
+- [x] Draft workflow "Workflow – Demo call follow-up" (Transcript generated → tag demo-lead → email alert)
+- [ ] Create a "TradeBooked Sales" pipeline and add the opportunity step to the demo workflow
+- [ ] At launch: buy the number, attach the demo agent to answer ALL calls, publish the follow-up workflow, test one call, add the "Call our AI receptionist" section to the website
+- [ ] Replace the scripted website chatbot with GHL Conversation AI (TradeBooked knowledge base, leads into GHL)
+- [ ] TradeBooked's own AI receptionist on the main TradeBooked number (same pattern as Avera)
