@@ -31,6 +31,12 @@ Full detail lives in the [GHL template build plan](../ghl/tradie-template-build-
 - [ ] **Advertise the GHL number** (website, Google profile, ads). Don't forward the client's personal mobile into GHL (personal callers would get business texts)
 - [ ] Client saves the number in their phone as "<Business> Leads"
 
+## Chatbot (if included)
+- [ ] Conversation AI bot: Web Chat only, Auto-pilot; instructions = business info + goals (answer first, ask about the job one question at a time, explain why before asking for name/mobile, offer the site visit, confirm next steps); never quote prices
+- [ ] Knowledge base: crawl the client's website (check training finished)
+- [ ] Chat widget: brand colour, short greeting, name + phone required, consent notice with `/privacy` link, linked to the bot; embed on every page (see 01)
+- [ ] Workflow "Website chat lead": Customer replied (Live chat) → card in New lead (source Website chat) → tag chat-lead → owner email + SMS → wait 1 h → if not booked, text the `/book` link
+
 ## Go live and test
 - [ ] Publish workflows 1, 3, 4, 5, 6, 7, 8
 - [ ] Test as a fake customer (use `yourname+test1@gmail.com`): form → card "Name – Service – Suburb", owner email + text alert, instant reply; reply → card moves to Contacted; call the number and don't answer → voicemail + text-back; book via `/book` → confirmation; move a test card to Job completed → review request. Delete test contacts

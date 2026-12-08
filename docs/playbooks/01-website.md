@@ -18,6 +18,7 @@ Hosting is always **Cloudflare Pages** (see [hosting standard](../hosting.md)). 
 - [ ] Reviews/testimonials section (real ones only)
 - [ ] Footer: "Website by TradeBooked"; business name, ABN, service area, hours
 - [ ] 404 page, favicon, apple-touch-icon
+- [ ] GHL chat widget embed (`<script src="https://widgets.leadconnectorhq.com/loader.js" … data-widget-id="…">`) just before `</body>` on every page, if the client has the chatbot. Check the bubble clears any sticky mobile call bar (widget bottom offset ~80px)
 - [ ] Google tag (Ads conversion tracking) in every `<head>`; phone-tap conversion script (see 03)
 - [ ] `sitemap.xml` (indexable pages only) and `robots.txt` pointing to it
 
