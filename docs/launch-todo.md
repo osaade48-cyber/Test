@@ -18,5 +18,6 @@ Do these when tradebooked.com.au goes live on Cloudflare Pages.
 - [x] Draft workflow "Workflow – Demo call follow-up" (Transcript generated → tag demo-lead → email alert)
 - [ ] Create a "TradeBooked Sales" pipeline and add the opportunity step to the demo workflow
 - [ ] At launch: buy the number, attach the demo agent to answer ALL calls, publish the follow-up workflow, test one call, add the "Call our AI receptionist" section to the website
-- [ ] Replace the scripted website chatbot with GHL Conversation AI (TradeBooked knowledge base, leads into GHL)
+- [x] Replace the scripted website chatbot with GHL Conversation AI widget (embedded in footer; works once the site is live)
+- [ ] Chat lead alert workflow (Customer replied / chat started → email + text me) and check the widget clears the mobile thumb bar
 - [ ] TradeBooked's own AI receptionist on the main TradeBooked number (same pattern as Avera)
