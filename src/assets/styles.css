@@ -2254,3 +2254,7 @@ a, button, .btn, summary, label, input[type="checkbox"], input[type="radio"] { t
 @media (max-width: 900px) { .hiw-proof { grid-template-columns: minmax(0, 1fr); } }
 .bcard__alt { margin: -2px 0 6px; padding: 8px 12px; border-radius: 10px; background: var(--orange-soft); color: var(--orange-deep); font-size: 13.5px; line-height: 1.4; }
 .bcard__alt b { color: var(--orange-deep); }
+
+/* Case study proof pill (Google Ads hero) */
+.proof-pill { display: inline-block; margin-top: 18px; padding: 10px 16px; border-radius: 14px; background: var(--orange-soft); border: 1px solid rgba(242,106,27,.35); color: var(--fg); font-size: 15.5px; line-height: 1.45; max-width: 640px; }
+.proof-pill b { color: var(--orange-hot); }
